@@ -16,12 +16,6 @@ const nextConfig = {
   sassOptions: {
     includePaths: [path.join(__dirname, 'src/styles')],
   },
-  env: {
-    NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY:
-      process.env.VITE_WEB3FORMS_ACCESS_KEY ||
-      process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ||
-      '319cf23f-b091-4f65-8a31-920030bdde78',
-  },
   async redirects() {
     return [
       {

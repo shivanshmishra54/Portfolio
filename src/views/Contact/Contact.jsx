@@ -51,10 +51,7 @@ export default function Contact() {
       return;
     }
 
-    const apiKey = 
-      process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || 
-      process.env.NEXT_PUBLIC_WEB3FORMS_KEY ||
-      '319cf23f-b091-4f65-8a31-920030bdde78';
+    const apiKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {

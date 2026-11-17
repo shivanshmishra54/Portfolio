@@ -86,12 +86,7 @@ export function ContactModal({ isOpen, onClose, context, onSuccess }) {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    const apiKey = 
-      process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || 
-      process.env.NEXT_PUBLIC_WEB3FORMS_KEY ||
-      (typeof process !== 'undefined' && process.env?.VITE_WEB3FORMS_ACCESS_KEY) ||
-      (typeof process !== 'undefined' && process.env?.VITE_WEB3FORMS_KEY) ||
-      '319cf23f-b091-4f65-8a31-920030bdde78';
+    const apiKey = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
     
     if (!apiKey) {
       console.error('Web3Forms API key is missing');
