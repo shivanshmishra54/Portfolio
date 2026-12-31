@@ -8,7 +8,7 @@ export default function robots() {
       allow: '/',
       disallow: ['/private/'],
     },
-    sitemap: 'https://shivansh-mishra.netlify.app/sitemap.xml',
-    host: 'https://shivansh-mishra.netlify.app',
+    sitemap: 'https://shivanshmishra.is-a.dev/sitemap.xml',
+    host: 'https://shivanshmishra.is-a.dev',
   };
 }

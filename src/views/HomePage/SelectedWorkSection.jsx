@@ -9,7 +9,7 @@ import { ProjectVisualBanner } from '../../components/ui/ProjectVisualBanner';
 import { CircularCardDeck } from '../../components/ui/CircularCardDeck';
 
 export function SelectedWorkSection() {
-  const featured = getFeaturedProjects().slice(0, 4);
+  const featured = getFeaturedProjects();
 
   return (
     <section className="py-24 md:py-32 bg-[#030303] text-[#f1eee8] transition-colors duration-300 overflow-hidden border-t border-white/[0.08]">

@@ -1,5 +1,61 @@
 export const projects = [
   {
+    id: "charge-nova",
+    slug: "ev-routing-telemetry-platform",
+    category: "fullstack",
+    github: "https://github.com/shivanshmishra54/ev-routing-telemetry-platform-",
+    liveDemo: null,
+    image: null,
+    color: "#171717",
+    paths: {
+      freelancer: true,
+      developer: true
+    },
+    freelancer: {
+      title: "CHARGE-NOVA",
+      summary: "EV Routing, Smart Charging Optimizer & Telemetry Platform",
+      problem: "Long-distance EV drivers face range anxiety from static range estimates, off-route charger detours, unmodeled charging tapers, live traffic blind spots, and single-device cockpit lock-in.",
+      solution: "Built a full-stack EV highway trip planner and telemetry platform combining OSRM polyline-snapped charging halts, thermal/HVAC range derating, live TomTom traffic overlays, slot reservations, and QR-based passenger companion sync.",
+      features: [
+        "Polyline-Snapped Halt Optimizer",
+        "Thermal & HVAC Range Derating",
+        "Live TomTom Traffic Proxy",
+        "Zero-Install Passenger QR Sync",
+        "EV vs. ICE Cost & CO₂ Analytics"
+      ],
+      outcome: "Delivered a resilient, serverless-ready EV trip planning ecosystem with CC/CV charging time modeling, spatial station caching, community reviews, and offline-friendly GPX exports."
+    },
+    developer: {
+      title: "CHARGE-NOVA — EV Routing & Telemetry Platform",
+      overview: "Full-stack EV highway trip planner and live telemetry simulator engineered with React 18, Vite 5, Node.js/Express, and MongoDB GeoJSON (2dsphere). Models HVAC/ambient heat range derating, CC/CV charging tapers, server-proxied TomTom traffic flow, and zero-config LAN QR companion pairing.",
+      technologies: [
+        "React 18",
+        "Vite 5",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Leaflet",
+        "OSRM",
+        "TomTom API",
+        "JWT",
+        "Tailwind CSS"
+      ],
+      architecture: {
+        description: "Multi-tier architecture pairing a React/Leaflet geospatial client with an Express REST API (serverless-ready for Vercel). Uses MongoDB 2dsphere spatial indexing with OpenChargeMap fallback, a server-side TomTom traffic proxy, JWT-authenticated per-user route and reservation history, and in-memory persistence fallback if the database is unavailable."
+      },
+      challenges: [
+        "Snapping optimal charging stops strictly onto dense OSRM road polylines without losing Haversine segment precision",
+        "Modeling realistic lithium-ion CC/CV charging tapers (70% SoC knee) combined with AC load and ambient heat penalties",
+        "Keeping third-party traffic API keys private while gracefully degrading to estimated corridor flow on auth or network failures"
+      ],
+      engineeringDecisions: [
+        "Server-side batch TomTom proxy (/api/traffic/flow) to protect TOMTOM_API_KEY and bound per-request latency",
+        "MongoDB 2dsphere geospatial cache with serverless-safe connection reuse and in-memory fallback",
+        "OS network interface discovery (/api/network-info) prioritizing Wi-Fi/WLAN adapters for zero-install passenger QR pairing"
+      ]
+    }
+  },
+  {
     id: "shorturl",
     slug: "shorturl",
     category: "backend",

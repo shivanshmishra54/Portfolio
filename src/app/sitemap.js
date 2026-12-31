@@ -3,7 +3,7 @@
  * Generates an SEO-optimized sitemap for search crawlers.
  */
 export default function sitemap() {
-  const baseUrl = 'https://shivansh-mishra.netlify.app';
+  const baseUrl = 'https://shivanshmishra.is-a.dev';
   const lastModified = new Date();
 
   return [

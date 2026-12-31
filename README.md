@@ -10,7 +10,7 @@
   A premium, editorial monochrome, 3D-enhanced portfolio built with <strong>Next.js 14 App Router</strong>, <strong>React 18</strong>, <strong>Tailwind CSS</strong>, and a custom <strong>Canvas 3D Particle Engine</strong>.
 </p>
 
-[![Live Site](https://img.shields.io/badge/Live_Site-shivansh--mishra.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://shivansh-mishra.netlify.app)
+[![Live Site](https://img.shields.io/badge/Live_Site-shivanshmishra.is--a.dev-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://shivanshmishra.is-a.dev)
 [![Next.js](https://img.shields.io/badge/Next.js_14-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
@@ -18,7 +18,7 @@
 
 <br />
 
-**[Explore Live Portfolio ↗](https://shivansh-mishra.netlify.app)** &nbsp;•&nbsp; **[Engineering Profile ↗](https://shivansh-mishra.netlify.app/developer)** &nbsp;•&nbsp; **[Freelance Services ↗](https://shivansh-mishra.netlify.app/freelancer)** &nbsp;•&nbsp; **[In Motion 3D Odyssey ↗](https://shivansh-mishra.netlify.app/3d-lab)**
+**[Explore Live Portfolio ↗](https://shivanshmishra.is-a.dev)** &nbsp;•&nbsp; **[Engineering Profile ↗](https://shivanshmishra.is-a.dev/developer)** &nbsp;•&nbsp; **[Freelance Services ↗](https://shivanshmishra.is-a.dev/freelancer)** &nbsp;•&nbsp; **[In Motion 3D Odyssey ↗](https://shivanshmishra.is-a.dev/3d-lab)**
 
 </div>
 
@@ -91,11 +91,11 @@ Sub-10ms edge redirects configured at both the Next.js runtime and Netlify globa
 
 | Route | Canonical Path | Target Audience & Content |
 |---|---|---|
-| **Overview** | [`/`](https://shivansh-mishra.netlify.app/) | Brand overview, kinetic proof strip, selected work preview, path selector |
-| **Developer** | [`/developer`](https://shivansh-mishra.netlify.app/developer) | Distributed systems, Spring Boot stack, coding profiles, 3D certificates deck |
-| **Freelancer** | [`/freelancer`](https://shivansh-mishra.netlify.app/freelancer) | Client services, case studies, workflow, interactive inquiry brief |
-| **Journey** | [`/journey`](https://shivansh-mishra.netlify.app/journey) | Chronological milestone timeline from early code to production microservices |
-| **In Motion** | [`/3d-lab`](https://shivansh-mishra.netlify.app/3d-lab) | 7-scene narrative character odyssey with scroll-driven particle transformation |
+| **Overview** | [`/`](https://shivanshmishra.is-a.dev/) | Brand overview, kinetic proof strip, selected work preview, path selector |
+| **Developer** | [`/developer`](https://shivanshmishra.is-a.dev/developer) | Distributed systems, Spring Boot stack, coding profiles, 3D certificates deck |
+| **Freelancer** | [`/freelancer`](https://shivanshmishra.is-a.dev/freelancer) | Client services, case studies, workflow, interactive inquiry brief |
+| **Journey** | [`/journey`](https://shivanshmishra.is-a.dev/journey) | Chronological milestone timeline from early code to production microservices |
+| **In Motion** | [`/3d-lab`](https://shivanshmishra.is-a.dev/3d-lab) | 7-scene narrative character odyssey with scroll-driven particle transformation |
 
 ---
 
@@ -155,7 +155,7 @@ npm run lint
 **Shivansh Mishra**  
 *Systems Architect · Full-Stack Developer · B.Tech IT at K.J. Somaiya Institute of Technology*
 
-- **Website**: [shivansh-mishra.netlify.app](https://shivansh-mishra.netlify.app)
+- **Website**: [shivanshmishra.is-a.dev](https://shivanshmishra.is-a.dev)
 - **GitHub**: [@shivanshmishra54](https://github.com/shivanshmishra54)
 - **LinkedIn**: [linkedin.com/in/shivansh-mishra54](https://www.linkedin.com/in/shivansh-mishra54)
 - **LeetCode**: [leetcode.com/u/shivanshmishra54](https://leetcode.com/u/shivanshmishra54/)

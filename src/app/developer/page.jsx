@@ -11,7 +11,7 @@ export const metadata = {
     title: 'Software Developer — Systems & Architecture | Shivansh Mishra',
     description:
       'Software engineering portfolio of Shivansh Mishra. Explore distributed microservices, low-latency Base-62 engines, competitive programming, and technical certifications.',
-    url: 'https://shivansh-mishra.netlify.app/developer',
+    url: 'https://shivanshmishra.is-a.dev/developer',
     images: [{ url: '/hero-editorial.webp', width: 1200, height: 630, alt: 'Shivansh Mishra Developer Portfolio' }],
   },
   twitter: {
