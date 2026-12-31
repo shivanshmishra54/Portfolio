@@ -9,7 +9,7 @@ export const metadata = {
     title: 'In Motion — 3D Narrative Odyssey | Shivansh Mishra',
     description:
       'Scroll-synchronized 3D particle transformation journey of Shivansh Mishra across 7 verified engineering chapters.',
-    url: 'https://shivansh-mishra.netlify.app/3d-lab',
+    url: 'https://shivanshmishra.is-a.dev/3d-lab',
     type: 'website',
     images: [
       {

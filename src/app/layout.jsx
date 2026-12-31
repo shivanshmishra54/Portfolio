@@ -5,14 +5,14 @@ import { Footer } from '../components/layout/Footer';
 import { Providers } from './providers';
 
 export const metadata = {
-  metadataBase: new URL('https://shivansh-mishra.netlify.app'),
+  metadataBase: new URL('https://shivanshmishra.is-a.dev'),
   title: {
     default: 'Shivansh Mishra — Systems Architect & Full-Stack Developer',
     template: '%s | Shivansh Mishra',
   },
   description:
     'Personal portfolio of Shivansh Mishra — Systems Architect and Full-Stack Developer. Building resilient microservices, low-latency engines, and high-impact web apps.',
-  authors: [{ name: 'Shivansh Mishra', url: 'https://shivansh-mishra.netlify.app' }],
+  authors: [{ name: 'Shivansh Mishra', url: 'https://shivanshmishra.is-a.dev' }],
   creator: 'Shivansh Mishra',
   keywords: [
     'Shivansh Mishra',
@@ -47,7 +47,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://shivansh-mishra.netlify.app',
+    url: 'https://shivanshmishra.is-a.dev',
     title: 'Shivansh Mishra — Systems Architect & Full-Stack Developer',
     description:
       'Personal portfolio of Shivansh Mishra — Systems Architect and Full-Stack Developer. Building resilient microservices, low-latency engines, and high-impact web apps.',
@@ -85,11 +85,11 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Person',
-      '@id': 'https://shivansh-mishra.netlify.app/#person',
+      '@id': 'https://shivanshmishra.is-a.dev/#person',
       name: 'Shivansh Mishra',
       jobTitle: 'Systems Architect & Full-Stack Developer',
-      url: 'https://shivansh-mishra.netlify.app',
-      image: 'https://shivansh-mishra.netlify.app/hero-editorial.webp',
+      url: 'https://shivanshmishra.is-a.dev',
+      image: 'https://shivanshmishra.is-a.dev/hero-editorial.webp',
       email: 'shivansh54mishra@gmail.com',
       sameAs: [
         'https://github.com/shivanshmishra54',
@@ -116,26 +116,26 @@ const jsonLd = {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://shivansh-mishra.netlify.app/#website',
-      url: 'https://shivansh-mishra.netlify.app',
+      '@id': 'https://shivanshmishra.is-a.dev/#website',
+      url: 'https://shivanshmishra.is-a.dev',
       name: 'Shivansh Mishra Portfolio',
       description:
         'Personal portfolio of Shivansh Mishra — Systems Architect and Full-Stack Developer.',
       publisher: {
-        '@id': 'https://shivansh-mishra.netlify.app/#person',
+        '@id': 'https://shivanshmishra.is-a.dev/#person',
       },
       inLanguage: 'en-US',
     },
     {
       '@type': 'ProfilePage',
-      '@id': 'https://shivansh-mishra.netlify.app/#webpage',
-      url: 'https://shivansh-mishra.netlify.app',
+      '@id': 'https://shivanshmishra.is-a.dev/#webpage',
+      url: 'https://shivanshmishra.is-a.dev',
       name: 'Shivansh Mishra — Systems Architect & Full-Stack Developer',
       isPartOf: {
-        '@id': 'https://shivansh-mishra.netlify.app/#website',
+        '@id': 'https://shivanshmishra.is-a.dev/#website',
       },
       mainEntity: {
-        '@id': 'https://shivansh-mishra.netlify.app/#person',
+        '@id': 'https://shivanshmishra.is-a.dev/#person',
       },
     },
   ],

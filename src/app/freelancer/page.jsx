@@ -11,7 +11,7 @@ export const metadata = {
     title: 'Freelance Software Developer — Client Solutions & MVPs | Shivansh Mishra',
     description:
       'Hire Shivansh Mishra as a freelance software developer. Full-stack web applications, MVP architecture, high-converting digital products, and client solutions.',
-    url: 'https://shivansh-mishra.netlify.app/freelancer',
+    url: 'https://shivanshmishra.is-a.dev/freelancer',
     images: [{ url: '/hero-editorial.webp', width: 1200, height: 630, alt: 'Shivansh Mishra Freelance Solutions' }],
   },
   twitter: {
